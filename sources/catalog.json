@@ -1,0 +1,16 @@
+[
+  {
+    "id": "cycle_counts",
+    "title": "Cycle counts",
+    "keywords": ["inventory", "warehouse", "cycle count", "physical count", "location", "frequency", "schedule"],
+    "path": "cycle_counts.md",
+    "url": "https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/cycle_counts.html"
+  },
+  {
+    "id": "inventory_adjustments",
+    "title": "Inventory adjustments",
+    "keywords": ["inventory", "stock", "discrepancy", "difference", "counted quantity", "on hand", "adjustment"],
+    "path": "inventory_adjustments.md",
+    "url": "https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/count_products.html"
+  }
+]
